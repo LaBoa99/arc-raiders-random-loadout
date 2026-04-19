@@ -1,0 +1,20 @@
+<div class="weapon-slot-inner">
+  @if (weapon()) {
+    @if (roman) {
+      <span class="weapon-roman">{{ roman }}</span>
+    }
+
+    <img [src]="weapon()!.Image" [alt]="weapon()!.Name" />
+    <span class="weapon-tooltip">{{ weapon()!.Name }}</span>
+
+    @if (mods().length) {
+      <div class="weapon-mods">
+        @for (mod of mods(); track $index) {
+          <div class="weapon-mod" [title]="mod['Weapon Mod']">
+            <img [src]="mod.Image" [alt]="mod['Weapon Mod']" />
+          </div>
+        }
+      </div>
+    }
+  }
+</div>

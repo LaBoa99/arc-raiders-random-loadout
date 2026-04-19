@@ -1,0 +1,1386 @@
+{
+  "base_path": "assets/arc-raiders",
+  "sections": {
+    "weapons": {
+      "label": "Weapons",
+      "items": [
+        {
+          "Name": "Kettle",
+          "Ammo Type": "Light Ammo",
+          "Firing Mode": "Semi-Automatic",
+          "Damage": "8.5",
+          "Fire Rate": "30",
+          "Range": "42.8",
+          "Mod Slots": "MuzzleUnderbarrelLight MagazineStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/c1/Kettle-Level1.png/160px-Kettle-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Underbarrel",
+            "Light Magazine",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Rattler",
+          "Ammo Type": "Medium Ammo",
+          "Firing Mode": "Fully-Automatic",
+          "Damage": "9",
+          "Fire Rate": "33.3",
+          "Range": "56.2",
+          "Mod Slots": "MuzzleUnderbarrelStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/b/be/Rattler-Level1.png/160px-Rattler-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Underbarrel",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Arpeggio",
+          "Ammo Type": "Medium Ammo",
+          "Firing Mode": "3-Round Burst",
+          "Damage": "9.5",
+          "Fire Rate": "18.3",
+          "Range": "55.9",
+          "Mod Slots": "MuzzleUnderbarrelMedium MagazineStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/6/6c/Arpeggio-Level1.png/160px-Arpeggio-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Underbarrel",
+            "Medium Magazine",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Tempest",
+          "Ammo Type": "Medium Ammo",
+          "Firing Mode": "Fully-Automatic",
+          "Damage": "10",
+          "Fire Rate": "36.7",
+          "Range": "55.9",
+          "Mod Slots": "MuzzleUnderbarrelMedium Magazine",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/c9/Tempest-Level1.png/160px-Tempest-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Underbarrel",
+            "Medium Magazine"
+          ]
+        },
+        {
+          "Name": "Bettina",
+          "Ammo Type": "Heavy Ammo",
+          "Firing Mode": "Fully-Automatic",
+          "Damage": "14",
+          "Fire Rate": "32",
+          "Range": "51.3",
+          "Mod Slots": "MuzzleUnderbarrelStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/ac/Bettina.png/160px-Bettina.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Underbarrel",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Ferro",
+          "Ammo Type": "Heavy Ammo",
+          "Firing Mode": "Break-Action",
+          "Damage": "40",
+          "Fire Rate": "6.6",
+          "Range": "53.1",
+          "Mod Slots": "MuzzleUnderbarrelStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/b/b0/Ferro-Level1.png/160px-Ferro-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Underbarrel",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Renegade",
+          "Ammo Type": "Medium Ammo",
+          "Firing Mode": "Lever-Action",
+          "Damage": "35",
+          "Fire Rate": "21",
+          "Range": "68.8",
+          "Mod Slots": "MuzzleMedium MagazineStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/b/b5/Renegade-Level1.png/160px-Renegade-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Medium Magazine",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Aphelion[1]",
+          "Ammo Type": "Energy Clip",
+          "Firing Mode": "2-Round Burst",
+          "Damage": "25",
+          "Fire Rate": "9",
+          "Range": "76",
+          "Mod Slots": "UnderbarrelStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/8/88/Aphelion.png/160px-Aphelion.png.webp",
+          "Mod Components": [
+            "Underbarrel",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Stitcher",
+          "Ammo Type": "Light Ammo",
+          "Firing Mode": "Fully-Automatic",
+          "Damage": "6.5",
+          "Fire Rate": "45.3",
+          "Range": "42.1",
+          "Mod Slots": "MuzzleUnderbarrelLight MagazineStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/3/3a/Stitcher-Level1.png/160px-Stitcher-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Underbarrel",
+            "Light Magazine",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Canto",
+          "Ammo Type": "Medium Ammo",
+          "Firing Mode": "Fully-Automatic",
+          "Damage": "6.5",
+          "Fire Rate": "56.7",
+          "Range": "51",
+          "Mod Slots": "MuzzleUnderbarrelLight MagazineStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/8/83/Canto-Level1.png/160px-Canto-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Underbarrel",
+            "Light Magazine",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Bobcat",
+          "Ammo Type": "Light Ammo",
+          "Firing Mode": "Fully-Automatic",
+          "Damage": "6",
+          "Fire Rate": "66.7",
+          "Range": "44",
+          "Mod Slots": "MuzzleUnderbarrelLight MagazineStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/3/36/Bobcat-Level1.png/160px-Bobcat-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Underbarrel",
+            "Light Magazine",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Il Toro",
+          "Ammo Type": "Shotgun Ammo",
+          "Firing Mode": "Pump-Action",
+          "Damage": "67.5",
+          "Fire Rate": "14",
+          "Range": "20",
+          "Mod Slots": "Shotgun MuzzleUnderbarrelShotgun MagazineStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/50/Il_Toro-Level1.png/160px-Il_Toro-Level1.png.webp",
+          "Mod Components": [
+            "Shotgun Muzzle",
+            "Underbarrel",
+            "Shotgun Magazine",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Vulcano",
+          "Ammo Type": "Shotgun Ammo",
+          "Firing Mode": "Semi-Automatic",
+          "Damage": "49.5",
+          "Fire Rate": "26.3",
+          "Range": "26",
+          "Mod Slots": "Shotgun MuzzleUnderbarrelShotgun MagazineStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/d/da/Vulcano-Level1.png/160px-Vulcano-Level1.png.webp",
+          "Mod Components": [
+            "Shotgun Muzzle",
+            "Underbarrel",
+            "Shotgun Magazine",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Dolabra",
+          "Ammo Type": "Energy Clip",
+          "Firing Mode": "Semi-Automatic",
+          "Damage": "?",
+          "Fire Rate": "?",
+          "Range": "?",
+          "Mod Slots": "N/A",
+          "Image": "https://arcraiders.wiki/w/images/thumb/0/07/Dolabra-Level1.png/160px-Dolabra-Level1.png.webp",
+          "Mod Components": []
+        },
+        {
+          "Name": "Hairpin",
+          "Ammo Type": "Light Ammo",
+          "Firing Mode": "Slide-Action",
+          "Damage": "20",
+          "Fire Rate": "9",
+          "Range": "38.6",
+          "Mod Slots": "Light Magazine",
+          "Image": "https://arcraiders.wiki/w/images/thumb/6/65/Hairpin-Level1.png/160px-Hairpin-Level1.png.webp",
+          "Mod Components": [
+            "Light Magazine"
+          ]
+        },
+        {
+          "Name": "Burletta",
+          "Ammo Type": "Light Ammo",
+          "Firing Mode": "Semi-Automatic",
+          "Damage": "10",
+          "Fire Rate": "28",
+          "Range": "41.7",
+          "Mod Slots": "MuzzleLight Magazine",
+          "Image": "https://arcraiders.wiki/w/images/thumb/d/d4/Burletta-Level1.png/160px-Burletta-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Light Magazine"
+          ]
+        },
+        {
+          "Name": "Venator",
+          "Ammo Type": "Medium Ammo",
+          "Firing Mode": "Semi-Automatic",
+          "Damage": "16",
+          "Fire Rate": "36.7",
+          "Range": "48.4",
+          "Mod Slots": "UnderbarrelMedium Magazine",
+          "Image": "https://arcraiders.wiki/w/images/thumb/b/b4/Venator-Level1.png/160px-Venator-Level1.png.webp",
+          "Mod Components": [
+            "Underbarrel",
+            "Medium Magazine"
+          ]
+        },
+        {
+          "Name": "Anvil",
+          "Ammo Type": "Heavy Ammo",
+          "Firing Mode": "Single-Action",
+          "Damage": "40",
+          "Fire Rate": "16.3",
+          "Range": "50.2",
+          "Mod Slots": "MuzzleTech Mod",
+          "Image": "https://arcraiders.wiki/w/images/thumb/0/00/Anvil-Level1.png/160px-Anvil-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Tech Mod"
+          ]
+        },
+        {
+          "Name": "Torrente",
+          "Ammo Type": "Medium Ammo",
+          "Firing Mode": "Fully-Automatic",
+          "Damage": "8",
+          "Fire Rate": "58.3",
+          "Range": "49.9",
+          "Mod Slots": "MuzzleMedium MagazineStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/1/1e/Torrente-Level1.png/160px-Torrente-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Medium Magazine",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Osprey",
+          "Ammo Type": "Medium Ammo",
+          "Firing Mode": "Bolt-Action",
+          "Damage": "45",
+          "Fire Rate": "17.7",
+          "Range": "80.3",
+          "Mod Slots": "MuzzleUnderbarrelMedium MagazineStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/ae/Osprey-Level1.png/160px-Osprey-Level1.png.webp",
+          "Mod Components": [
+            "Muzzle",
+            "Underbarrel",
+            "Medium Magazine",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Jupiter",
+          "Ammo Type": "Energy Clip",
+          "Firing Mode": "Bolt-Action",
+          "Damage": "60",
+          "Fire Rate": "7.7",
+          "Range": "71.7",
+          "Mod Slots": "N/A",
+          "Image": "https://arcraiders.wiki/w/images/thumb/6/68/Jupiter.png/160px-Jupiter.png.webp",
+          "Mod Components": []
+        },
+        {
+          "Name": "Hullcracker",
+          "Ammo Type": "Launcher Ammo",
+          "Firing Mode": "Pump-Action",
+          "Damage": "100",
+          "Fire Rate": "20.3",
+          "Range": "38.9",
+          "Mod Slots": "UnderbarrelStock",
+          "Image": "https://arcraiders.wiki/w/images/thumb/b/ba/Hullcracker-Level1.png/160px-Hullcracker-Level1.png.webp",
+          "Mod Components": [
+            "Underbarrel",
+            "Stock"
+          ]
+        },
+        {
+          "Name": "Equalizer",
+          "Ammo Type": "Energy Clip",
+          "Firing Mode": "Fully-Automatic",
+          "Damage": "8",
+          "Fire Rate": "33.3",
+          "Range": "68.6",
+          "Mod Slots": "N/A",
+          "Image": "https://arcraiders.wiki/w/images/thumb/9/96/Equalizer.png/160px-Equalizer.png.webp",
+          "Mod Components": []
+        }
+      ]
+    },
+    "mods": {
+      "label": "Mods",
+      "items": [
+        {
+          "Weapon Mod": "Angled Grip I",
+          "Slot": "Underbarrel",
+          "Function": "20% Reduced Horizontal Recoil",
+          "Required Station": "Gunsmith 1",
+          "Crafting Materials": "Plastic Parts ×6Duct Tape ×1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/b/b5/Angled_Grip_I.png/50px-Angled_Grip_I.png.webp"
+        },
+        {
+          "Weapon Mod": "Angled Grip II",
+          "Slot": "Underbarrel",
+          "Function": "30% Reduced Horizontal Recoil",
+          "Required Station": "Gunsmith 2",
+          "Crafting Materials": "Mechanical Components ×2Duct Tape ×3",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/2b/Angled_Grip_II.png/50px-Angled_Grip_II.png.webp"
+        },
+        {
+          "Weapon Mod": "Angled Grip III",
+          "Slot": "Underbarrel",
+          "Function": "40% Reduced Horizontal Recoil30% Reduced ADS Speed",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Duct Tape ×5",
+          "Image": "https://arcraiders.wiki/w/images/thumb/0/0f/Angled_Grip_III.png/50px-Angled_Grip_III.png.webp"
+        },
+        {
+          "Weapon Mod": "Anvil Splitter",
+          "Slot": "Tech Mod",
+          "Function": "+3 Projectiles Per Shot70% Reduced Projectile Damage",
+          "Required Station": "",
+          "Crafting Materials": "",
+          "Image": "https://arcraiders.wiki/w/images/thumb/e/ef/Anvil_Splitter.png/50px-Anvil_Splitter.png.webp"
+        },
+        {
+          "Weapon Mod": "Compensator I",
+          "Slot": "Muzzle",
+          "Function": "20% Reduced Per-Shot Dispersion10% Reduced Max Shot Dispersion",
+          "Required Station": "Gunsmith 1",
+          "Crafting Materials": "Metal Parts ×6Wires ×1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/5f/Compensator_I.png/50px-Compensator_I.png.webp"
+        },
+        {
+          "Weapon Mod": "Compensator II",
+          "Slot": "Muzzle",
+          "Function": "40% Reduced Per-Shot Dispersion20% Reduced Max Shot Dispersion",
+          "Required Station": "Gunsmith 2",
+          "Crafting Materials": "Mechanical Components ×2Wires ×4",
+          "Image": "https://arcraiders.wiki/w/images/thumb/0/0a/Compensator_II.png/50px-Compensator_II.png.webp"
+        },
+        {
+          "Weapon Mod": "Compensator III",
+          "Slot": "Muzzle",
+          "Function": "60% Reduced Per-Shot Dispersion30% Reduced Max Shot Dispersion20% Increased Durability Burn Rate",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Wires ×8",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/af/Compensator_III.png/50px-Compensator_III.png.webp"
+        },
+        {
+          "Weapon Mod": "Extended Barrel",
+          "Slot": "Muzzle",
+          "Function": "<span class=\"template-icon \"></span>25% Increased Bullet Velocity<span class=\"template-icon \"></span>15% Increased Vertical Recoil",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Wires ×8",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/2f/Extended_Barrel.png/50px-Extended_Barrel.png.webp"
+        },
+        {
+          "Weapon Mod": "Extended Light Mag I",
+          "Slot": "Light Magazine",
+          "Function": "+5 Magazine Size",
+          "Required Station": "Gunsmith 1",
+          "Crafting Materials": "Plastic Parts ×6Steel Spring ×1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/23/Extended_Light_Mag_I.png/50px-Extended_Light_Mag_I.png.webp"
+        },
+        {
+          "Weapon Mod": "Extended Light Mag II",
+          "Slot": "Light Magazine",
+          "Function": "+10 Magazine Size",
+          "Required Station": "Gunsmith 2",
+          "Crafting Materials": "Mechanical Components ×2Steel Spring ×3",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/cf/Extended_Light_Mag_II.png/50px-Extended_Light_Mag_II.png.webp"
+        },
+        {
+          "Weapon Mod": "Extended Light Mag III",
+          "Slot": "Light Magazine",
+          "Function": "+15 Magazine Size",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Steel Spring ×5",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/40/Extended_Light_Mag_III.png/50px-Extended_Light_Mag_III.png.webp"
+        },
+        {
+          "Weapon Mod": "Extended Medium Mag I",
+          "Slot": "Medium Magazine",
+          "Function": "+4 Magazine Size",
+          "Required Station": "Gunsmith 1",
+          "Crafting Materials": "Plastic Parts ×6Steel Spring ×1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/44/Extended_Medium_Mag_I.png/50px-Extended_Medium_Mag_I.png.webp"
+        },
+        {
+          "Weapon Mod": "Extended Medium Mag II",
+          "Slot": "Medium Magazine",
+          "Function": "+8 Magazine Size",
+          "Required Station": "Gunsmith 2",
+          "Crafting Materials": "Mechanical Components ×2Steel Spring ×3",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/50/Extended_Medium_Mag_II.png/50px-Extended_Medium_Mag_II.png.webp"
+        },
+        {
+          "Weapon Mod": "Extended Medium Mag III",
+          "Slot": "Medium Magazine",
+          "Function": "+12 Magazine Size",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Steel Spring ×5",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/a1/Extended_Medium_Mag_III.png/50px-Extended_Medium_Mag_III.png.webp"
+        },
+        {
+          "Weapon Mod": "Extended Shotgun Mag I",
+          "Slot": "Shotgun Magazine",
+          "Function": "+2 Magazine Size",
+          "Required Station": "Gunsmith 1",
+          "Crafting Materials": "Plastic Parts ×6Steel Spring ×1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/9/9b/Extended_Shotgun_Mag_I.png/50px-Extended_Shotgun_Mag_I.png.webp"
+        },
+        {
+          "Weapon Mod": "Extended Shotgun Mag II",
+          "Slot": "Shotgun Magazine",
+          "Function": "+4 Magazine Size",
+          "Required Station": "Gunsmith 2",
+          "Crafting Materials": "Mechanical Components ×2Steel Spring ×3",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/4f/Extended_Shotgun_Mag_II.png/50px-Extended_Shotgun_Mag_II.png.webp"
+        },
+        {
+          "Weapon Mod": "Extended Shotgun Mag III",
+          "Slot": "Shotgun Magazine",
+          "Function": "+6 Magazine Size",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Steel Spring ×5",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/77/Extended_Shotgun_Mag_III.png/50px-Extended_Shotgun_Mag_III.png.webp"
+        },
+        {
+          "Weapon Mod": "Horizontal Grip",
+          "Slot": "Underbarrel",
+          "Function": "30% Reduced Horizontal Recoil30% Reduced Vertical Recoil30% Reduced ADS Speed",
+          "Required Station": "",
+          "Crafting Materials": "",
+          "Image": "https://arcraiders.wiki/w/images/thumb/8/89/Horizontal_Grip.png/50px-Horizontal_Grip.png.webp"
+        },
+        {
+          "Weapon Mod": "Kinetic Converter",
+          "Slot": "Stock",
+          "Function": "15% Increased Fire Rate20% Increased Horizontal Recoil20% Increased Vertical Recoil",
+          "Required Station": "",
+          "Crafting Materials": "",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/71/Kinetic_Converter.png/50px-Kinetic_Converter.png.webp"
+        },
+        {
+          "Weapon Mod": "Lightweight Stock",
+          "Slot": "Stock",
+          "Function": "200% Increased ADS Speed30% Reduced Equip Time30% Reduced Unequip Time50% Increased Vertical Recoil50% Increased Recoil Recovery Time",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Duct Tape ×5",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/cb/Lightweight_Stock.png/50px-Lightweight_Stock.png.webp"
+        },
+        {
+          "Weapon Mod": "Muzzle Brake I",
+          "Slot": "Muzzle",
+          "Function": "15% Reduced Horizontal Recoil15% Reduced Vertical Recoil",
+          "Required Station": "Gunsmith 1",
+          "Crafting Materials": "Metal Parts ×6Wires ×1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/4f/Muzzle_Brake_I.png/50px-Muzzle_Brake_I.png.webp"
+        },
+        {
+          "Weapon Mod": "Muzzle Brake II",
+          "Slot": "Muzzle",
+          "Function": "20% Reduced Horizontal Recoil20% Reduced Vertical Recoil",
+          "Required Station": "Gunsmith 2",
+          "Crafting Materials": "Mechanical Components ×2Wires ×4",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/23/Muzzle_Brake_II.png/50px-Muzzle_Brake_II.png.webp"
+        },
+        {
+          "Weapon Mod": "Muzzle Brake III",
+          "Slot": "Muzzle",
+          "Function": "25% Reduced Horizontal Recoil Control25% Reduced Vertical Recoil Control20% Increased Durability Burn Rate",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Wires ×8",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/a2/Muzzle_Brake_III.png/50px-Muzzle_Brake_III.png.webp"
+        },
+        {
+          "Weapon Mod": "Padded Stock",
+          "Slot": "Stock",
+          "Function": "",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Duct Tape ×5",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/4b/Padded_Stock.png/50px-Padded_Stock.png.webp"
+        },
+        {
+          "Weapon Mod": "Shotgun Choke I",
+          "Slot": "Shotgun Muzzle",
+          "Function": "10% Reduced Base Dispersion",
+          "Required Station": "Gunsmith 1",
+          "Crafting Materials": "Metal Parts ×6Wires ×1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/0/07/Shotgun_Choke_I.png/50px-Shotgun_Choke_I.png.webp"
+        },
+        {
+          "Weapon Mod": "Shotgun Choke II",
+          "Slot": "Shotgun Muzzle",
+          "Function": "20% Reduced Base Dispersion",
+          "Required Station": "Gunsmith 2",
+          "Crafting Materials": "Mechanical Components ×2Wires ×4",
+          "Image": "https://arcraiders.wiki/w/images/thumb/6/63/Shotgun_Choke_II.png/50px-Shotgun_Choke_II.png.webp"
+        },
+        {
+          "Weapon Mod": "Shotgun Choke III",
+          "Slot": "Shotgun Muzzle",
+          "Function": "30% Reduced Base Dispersion20% Increased Durability Burn Rate",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Wires ×8",
+          "Image": "https://arcraiders.wiki/w/images/thumb/3/36/Shotgun_Choke_III.png/50px-Shotgun_Choke_III.png.webp"
+        },
+        {
+          "Weapon Mod": "Shotgun Silencer",
+          "Slot": "Shotgun Muzzle",
+          "Function": "50% Reduced Noise",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Wires ×8",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/4d/Shotgun_Silencer.png/50px-Shotgun_Silencer.png.webp"
+        },
+        {
+          "Weapon Mod": "Silencer I",
+          "Slot": "Muzzle",
+          "Function": "20% Reduced Noise",
+          "Required Station": "Gunsmith 2",
+          "Crafting Materials": "Mechanical Components ×2Wires ×4",
+          "Image": "https://arcraiders.wiki/w/images/thumb/f/f7/Silencer_I.png/50px-Silencer_I.png.webp"
+        },
+        {
+          "Weapon Mod": "Silencer II",
+          "Slot": "Muzzle",
+          "Function": "40% Reduced Noise",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Wires ×8",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/c0/Silencer_II.png/50px-Silencer_II.png.webp"
+        },
+        {
+          "Weapon Mod": "Silencer III",
+          "Slot": "Muzzle",
+          "Function": "60% Reduced Noise20% Increased Durability Burn Rate",
+          "Required Station": "",
+          "Crafting Materials": "",
+          "Image": "https://arcraiders.wiki/w/images/thumb/3/3e/Silencer_III.png/50px-Silencer_III.png.webp"
+        },
+        {
+          "Weapon Mod": "Stable Stock I",
+          "Slot": "Stock",
+          "Function": "20% Reduced Recoil Recovery Duration20% Reduced Dispersion Recovery Time",
+          "Required Station": "Gunsmith 1",
+          "Crafting Materials": "Rubber Parts ×6Duct Tape ×1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/8/8d/Stable_Stock_I.png/50px-Stable_Stock_I.png.webp"
+        },
+        {
+          "Weapon Mod": "Stable Stock II",
+          "Slot": "Stock",
+          "Function": "35% Reduced Recoil Recovery Duration35% Reduced Dispersion Recovery Time",
+          "Required Station": "Gunsmith 2",
+          "Crafting Materials": "Mechanical Components ×2Duct Tape ×3",
+          "Image": "https://arcraiders.wiki/w/images/thumb/b/b4/Stable_Stock_II.png/50px-Stable_Stock_II.png.webp"
+        },
+        {
+          "Weapon Mod": "Stable Stock III",
+          "Slot": "Stock",
+          "Function": "50% Reduced Recoil Recovery Duration50% Reduced Dispersion Recovery Time20% Increased Equip Time20% Increased Unequip Time",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Duct Tape ×5",
+          "Image": "https://arcraiders.wiki/w/images/thumb/e/eb/Stable_Stock_III.png/50px-Stable_Stock_III.png.webp"
+        },
+        {
+          "Weapon Mod": "Vertical Grip I",
+          "Slot": "Underbarrel",
+          "Function": "20% Reduced Vertical Recoil Control",
+          "Required Station": "Gunsmith 1",
+          "Crafting Materials": "Plastic Parts ×6Duct Tape ×1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/4d/Vertical_Grip_I.png/50px-Vertical_Grip_I.png.webp"
+        },
+        {
+          "Weapon Mod": "Vertical Grip II",
+          "Slot": "Underbarrel",
+          "Function": "30% Reduced Vertical Recoil",
+          "Required Station": "Gunsmith 2",
+          "Crafting Materials": "Mechanical Components ×2Duct Tape ×3",
+          "Image": "https://arcraiders.wiki/w/images/thumb/3/3c/Vertical_Grip_II.png/50px-Vertical_Grip_II.png.webp"
+        },
+        {
+          "Weapon Mod": "Vertical Grip III",
+          "Slot": "Underbarrel",
+          "Function": "40% Reduced Vertical Recoil30% Reduced ADS Speed",
+          "Required Station": "Gunsmith 3",
+          "Crafting Materials": "Mod Components ×2Duct Tape ×5",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/20/Vertical_Grip_III.png/50px-Vertical_Grip_III.png.webp"
+        }
+      ]
+    },
+    "maps": {
+      "label": "Maps",
+      "items": [
+        {
+          "Map": "Dam Battlegrounds",
+          "Details": "30 minute durationNo unlock requirements",
+          "Description": "Alcantara Power Plant, or \"The Dam\", stands as a silent sentinel amidst a toxic, waterlogged land, nourishing a riot of resilient vegetation and fauna. A monument echoing with the memories of a power once generated.",
+          "Image": "https://cdna.artstation.com/p/assets/images/images/094/263/128/large/daniel-henefalk-dam-01.webp?1764906376"
+        },
+        {
+          "Map": "Buried City",
+          "Details": "30 minute duration8 rounds played to unlock",
+          "Description": "Amidst the sand dunes in this arid wasteland you will find a remnant of the old world quite unlike the cold steel spires of the Exodus age. Walk these narrow streets and empty plazas, and know that people once lived here.",
+          "Image": "https://cdnb.artstation.com/p/assets/images/images/094/126/429/large/daniel-henefalk-bc-1.webp?1764563950"
+        },
+        {
+          "Map": "Spaceport",
+          "Details": "30 minute duration40 minute duration duringHidden Bunker12 rounds played to unlock",
+          "Description": "Acerra Spaceport is a majestic testament to humanity’s past ambitions. This is where the Exodus shuttles, vessels of hope and desperation, once roared into the heavens, leaving a beleaguered Earth behind.",
+          "Image": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/arc-raiders/a/aa/Spaceport.png?width=1920"
+        },
+        {
+          "Map": "The Blue Gate",
+          "Details": "30 minute duration40 minute duration duringLocked Gate18 rounds played to unlock",
+          "Description": "Blue Gate, a location higher up in the mountains featuring open areas, small towns, tunnels, and underground complexes to name a few.",
+          "Image": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/arc-raiders/4/4f/Blue_Gate.png?width=1920"
+        },
+        {
+          "Map": "Stella Montis",
+          "Details": "30 minute duration24 rounds played to unlock",
+          "Description": "A secluded research facility amidst snow-draped peaks, Stella Montis is said to have been the last bulwark of humanity's preservation.",
+          "Image": "https://images.steamusercontent.com/ugc/16864884632022585460/16EC00868EF58777BBA39CD4F4AF2D01382173AA/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
+        },
+        {
+          "Map": "Practice Range",
+          "Details": "2 hour duration4 rounds played to unlock",
+          "Description": "Nestled in a secluded mountain hollow, the echoed gunshots from this practice range seem to confuse ARC's sense of direction, creating a rare pocket of open-air safety. Raiders use this practice range to hone their skills, and catch up on some long-overdue stargazing.",
+          "Image": "https://images8.alphacoders.com/140/thumb-1920-1402588.png"
+        }
+      ]
+    },
+    "augments": {
+      "label": "Augments",
+      "items": [
+        {
+          "Augment": "Combat Mk. 1",
+          "Weight Limit": "45",
+          "ShieldCompatibility": "LightMedium",
+          "Ability": "",
+          "Integrated Tool": "",
+          "Slots: All Items": "16",
+          "Slots: Quick Use": "4",
+          "Slots: Safe Pocket": "1",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/1/14/Combat_Mk._1.png/50px-Combat_Mk._1.png.webp"
+        },
+        {
+          "Augment": "Combat Mk. 2",
+          "Weight Limit": "55",
+          "ShieldCompatibility": "LightMediumHeavy",
+          "Ability": "Restores 1 health every 5 seconds. When damage is taken, the effect is paused for 30 seconds.",
+          "Integrated Tool": "",
+          "Slots: All Items": "18",
+          "Slots: Quick Use": "4",
+          "Slots: Safe Pocket": "1",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "1",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/54/Combat_Mk._2.png/50px-Combat_Mk._2.png.webp"
+        },
+        {
+          "Augment": "Combat Mk. 3 (Aggressive)",
+          "Weight Limit": "65",
+          "ShieldCompatibility": "LightMediumHeavy",
+          "Ability": "Restores 2 health every 5 seconds. When damage is taken, the effect is paused for 30 seconds.",
+          "Integrated Tool": "",
+          "Slots: All Items": "18",
+          "Slots: Quick Use": "4",
+          "Slots: Safe Pocket": "1",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "2",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/a4/Combat_Mk._3_%28Aggressive%29.png/50px-Combat_Mk._3_%28Aggressive%29.png.webp"
+        },
+        {
+          "Augment": "Combat Mk. 3 (Flanking)",
+          "Weight Limit": "60",
+          "ShieldCompatibility": "Light",
+          "Ability": "Stowed or unequipped Pistols and Hand Cannons are 33% faster to equip.",
+          "Integrated Tool": "",
+          "Slots: All Items": "20",
+          "Slots: Quick Use": "5",
+          "Slots: Safe Pocket": "2",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "3",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/73/Combat_Mk._3_%28Flanking%29.png/50px-Combat_Mk._3_%28Flanking%29.png.webp"
+        },
+        {
+          "Augment": "Free Loadout Augment",
+          "Weight Limit": "35",
+          "ShieldCompatibility": "Light",
+          "Ability": "",
+          "Integrated Tool": "",
+          "Slots: All Items": "14",
+          "Slots: Quick Use": "4",
+          "Slots: Safe Pocket": "0",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/cf/Free_Loadout_Augment.png/50px-Free_Loadout_Augment.png.webp"
+        },
+        {
+          "Augment": "Looting Mk. 1",
+          "Weight Limit": "50",
+          "ShieldCompatibility": "Light",
+          "Ability": "",
+          "Integrated Tool": "",
+          "Slots: All Items": "18",
+          "Slots: Quick Use": "4",
+          "Slots: Safe Pocket": "1",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/27/Looting_Mk._1.png/50px-Looting_Mk._1.png.webp"
+        },
+        {
+          "Augment": "Looting Mk. 2",
+          "Weight Limit": "60",
+          "ShieldCompatibility": "Light",
+          "Ability": "Automatically throws off attached Ticks after 1s.",
+          "Integrated Tool": "",
+          "Slots: All Items": "22",
+          "Slots: Quick Use": "4",
+          "Slots: Safe Pocket": "2",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "3",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/7c/Looting_Mk._2.png/50px-Looting_Mk._2.png.webp"
+        },
+        {
+          "Augment": "Looting Mk. 3 (Cautious)",
+          "Weight Limit": "70",
+          "ShieldCompatibility": "Light",
+          "Ability": "Upon Shield break, automatically administers a weak Adrenaline Shot. Has a fixed cooldown.",
+          "Integrated Tool": "Integrated Binoculars",
+          "Slots: All Items": "24",
+          "Slots: Quick Use": "5",
+          "Slots: Safe Pocket": "2",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/6/68/Looting_Mk._3_%28Cautious%29.png/50px-Looting_Mk._3_%28Cautious%29.png.webp"
+        },
+        {
+          "Augment": "Looting Mk. 3 (Safekeeper)",
+          "Weight Limit": "65",
+          "ShieldCompatibility": "LightMediumHeavy",
+          "Ability": "A Safe Pocket that allows any items to be stored.",
+          "Integrated Tool": "",
+          "Slots: All Items": "18",
+          "Slots: Quick Use": "4",
+          "Slots: Safe Pocket": "1",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "2",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/c6/Looting_Mk._3_%28Safekeeper%29.png/50px-Looting_Mk._3_%28Safekeeper%29.png.webp"
+        },
+        {
+          "Augment": "Looting Mk. 3 (Survivor)",
+          "Weight Limit": "80",
+          "ShieldCompatibility": "LightMedium",
+          "Ability": "While downed and stationary, health regenerates up to 75% of max downed health.",
+          "Integrated Tool": "",
+          "Slots: All Items": "20",
+          "Slots: Quick Use": "5",
+          "Slots: Safe Pocket": "3",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/74/Looting_Mk._3_%28Survivor%29.png/50px-Looting_Mk._3_%28Survivor%29.png.webp"
+        },
+        {
+          "Augment": "Tactical Mk. 1",
+          "Weight Limit": "40",
+          "ShieldCompatibility": "LightMedium",
+          "Ability": "",
+          "Integrated Tool": "",
+          "Slots: All Items": "15",
+          "Slots: Quick Use": "5",
+          "Slots: Safe Pocket": "1",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/1/18/Tactical_Mk._1.png/50px-Tactical_Mk._1.png.webp"
+        },
+        {
+          "Augment": "Tactical Mk. 2",
+          "Weight Limit": "45",
+          "ShieldCompatibility": "LightMedium",
+          "Ability": "Upon Shield break, deploys a small smoke grenade. Has a fixed cooldown.",
+          "Integrated Tool": "",
+          "Slots: All Items": "17",
+          "Slots: Quick Use": "5",
+          "Slots: Safe Pocket": "1",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "1",
+          "Image": "https://arcraiders.wiki/w/images/thumb/6/6c/Tactical_Mk._2.png/50px-Tactical_Mk._2.png.webp"
+        },
+        {
+          "Augment": "Tactical Mk. 3 (Defensive)",
+          "Weight Limit": "60",
+          "ShieldCompatibility": "LightMediumHeavy",
+          "Ability": "Allows Shield Rechargers to be used while running.",
+          "Integrated Tool": "Integrated Shield Recharger",
+          "Slots: All Items": "20",
+          "Slots: Quick Use": "5",
+          "Slots: Safe Pocket": "1",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/a9/Tactical_Mk._3_%28Defensive%29.png/50px-Tactical_Mk._3_%28Defensive%29.png.webp"
+        },
+        {
+          "Augment": "Tactical Mk. 3 (Healing)",
+          "Weight Limit": "55",
+          "ShieldCompatibility": "LightMedium",
+          "Ability": "When revived from being downed, releases a healing cloud that instantly restores 20 health. Has a 30-second cooldown.",
+          "Integrated Tool": "",
+          "Slots: All Items": "16",
+          "Slots: Quick Use": "4",
+          "Slots: Safe Pocket": "3",
+          "Slots: Healing Items": "3",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/1/12/Tactical_Mk._3_%28Healing%29.png/50px-Tactical_Mk._3_%28Healing%29.png.webp"
+        },
+        {
+          "Augment": "Tactical Mk. 3 (Revival)",
+          "Weight Limit": "65",
+          "ShieldCompatibility": "Light",
+          "Ability": "Restores 1 health every 5 seconds. When damage is taken, the effect is paused for 30 seconds.",
+          "Integrated Tool": "Integrated Defibrillator",
+          "Slots: All Items": "16",
+          "Slots: Quick Use": "5",
+          "Slots: Safe Pocket": "2",
+          "Slots: Healing Items": "0",
+          "Slots: Grenades": "0",
+          "Slots: Trinkets": "0",
+          "Slots: Deployable Utilities": "0",
+          "Image": "https://arcraiders.wiki/w/images/thumb/e/e0/Tactical_Mk._3_%28Revival%29.png/50px-Tactical_Mk._3_%28Revival%29.png.webp"
+        }
+      ]
+    },
+    "shields": {
+      "label": "Shields",
+      "items": [
+        {
+          "Name": "Light Shield",
+          "Total Charge": "40",
+          "Damage Mitigation": "40%",
+          "Movement Penalty": "None",
+          "Weight": "5.0",
+          "Compatible Augments": "All Augments",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/40/Light_Shield.png/100px-Light_Shield.png.webp"
+        },
+        {
+          "Name": "Medium Shield",
+          "Total Charge": "70",
+          "Damage Mitigation": "42.5%",
+          "Movement Penalty": "5%",
+          "Weight": "7.0",
+          "Compatible Augments": "Combat Mk. 1Tactical Mk. 2Combat Mk. 2Tactical Mk. 3 (Healing)Combat Mk. 3 (Aggressive)Looting Mk. 3 (Survivor)",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/41/Medium_Shield.png/100px-Medium_Shield.png.webp"
+        },
+        {
+          "Name": "Heavy Shield",
+          "Total Charge": "80",
+          "Damage Mitigation": "52.5%",
+          "Movement Penalty": "15%",
+          "Weight": "9.0",
+          "Compatible Augments": "Combat Mk. 2Combat Mk. 3 (Aggressive)Tactical Mk. 3 (Defensive)",
+          "Image": "https://arcraiders.wiki/w/images/thumb/f/f9/Heavy_Shield.png/100px-Heavy_Shield.png.webp"
+        }
+      ]
+    },
+    "quick_use": {
+      "label": "Quick Use",
+      "items": [
+        {
+          "Name": "Agave",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/47/Agave.png/50px-Agave.png.webp",
+          "Healing": "1/s",
+          "Use Time": "1s",
+          "Duration": "10s",
+          "Description": "A piece of an agave leaf. Can be used to regain a small amount of health."
+        },
+        {
+          "Name": "Bandage",
+          "Image": "https://arcraiders.wiki/w/images/thumb/0/0c/Bandage.png/50px-Bandage.png.webp",
+          "Healing": "2/s",
+          "Use Time": "1.5s",
+          "Duration": "10s",
+          "Description": "A medical item that gradually restores health over time."
+        },
+        {
+          "Name": "Defibrillator",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/5f/Defibrillator.png/50px-Defibrillator.png.webp",
+          "Healing": "50",
+          "Use Time": "1.5s",
+          "Duration": "-",
+          "Description": "An injection to quickly revive downed raiders and restores some health."
+        },
+        {
+          "Name": "Integrated Defibrillator",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/5f/Defibrillator.png/50px-Defibrillator.png.webp",
+          "Healing": "50",
+          "Use Time": "1.5s",
+          "Duration": "-",
+          "Description": "Reusable Defibrillator included in theTactical Mk. 3 (Revival)augment."
+        },
+        {
+          "Name": "Expired Pasta",
+          "Image": "https://arcraiders.wiki/w/images/thumb/9/91/Expired_Pasta.png/50px-Expired_Pasta.png.webp",
+          "Healing": "15",
+          "Use Time": "1s",
+          "Duration": "-",
+          "Description": "Can (reluctantly) be consumed to restore small amounts of health."
+        },
+        {
+          "Name": "Fabric",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/2b/Fabric.png/50px-Fabric.png.webp",
+          "Healing": "0.4/s",
+          "Use Time": "1s",
+          "Duration": "25s",
+          "Description": "Can be used to slowly restore small amounts of health."
+        },
+        {
+          "Name": "Fruit Mix",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/5a/Fruit_Mix.png/50px-Fruit_Mix.png.webp",
+          "Healing": "25",
+          "Use Time": "2s",
+          "Duration": "-",
+          "Description": "A food item that moderately increases both health and stamina."
+        },
+        {
+          "Name": "Herbal Bandage",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/c5/Herbal_Bandage.png/50px-Herbal_Bandage.png.webp",
+          "Healing": "3.5/s",
+          "Use Time": "1.5s",
+          "Duration": "10s",
+          "Description": "An improvised medical item that gradually restores health over time."
+        },
+        {
+          "Name": "Moss",
+          "Image": "https://arcraiders.wiki/w/images/thumb/6/64/Moss.png/50px-Moss.png.webp",
+          "Healing": "1/s",
+          "Use Time": "1s",
+          "Duration": "10s",
+          "Description": "Can be consumed to regain a small amount of health."
+        },
+        {
+          "Name": "Mushroom",
+          "Image": "https://arcraiders.wiki/w/images/thumb/8/8c/Mushroom.png/50px-Mushroom.png.webp",
+          "Healing": "15",
+          "Use Time": "1s",
+          "Duration": "-",
+          "Description": "Can be consumed to regain a small amount of health."
+        },
+        {
+          "Name": "Resin",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/2c/Resin.png/50px-Resin.png.webp",
+          "Healing": "1/s",
+          "Use Time": "1s",
+          "Duration": "10s",
+          "Description": "Can be used to gradually restore a small amount of health over time."
+        },
+        {
+          "Name": "Sterilized Bandage",
+          "Image": "https://arcraiders.wiki/w/images/thumb/9/99/Sterilized_Bandage.png/50px-Sterilized_Bandage.png.webp",
+          "Healing": "5/s",
+          "Use Time": "1.5s",
+          "Duration": "10s",
+          "Description": "A medical item that gradually restores a large amount of health over time."
+        },
+        {
+          "Name": "Vita Shot",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/7d/Vita_Shot.png/50px-Vita_Shot.png.webp",
+          "Healing": "50",
+          "Use Time": "4s",
+          "Duration": "-",
+          "Description": "A medical item that restores a large amount of health."
+        },
+        {
+          "Name": "Vita Spray",
+          "Image": "https://arcraiders.wiki/w/images/thumb/1/1d/Vita_Spray.png/50px-Vita_Spray.png.webp",
+          "Healing": "10/s",
+          "Use Time": "0s",
+          "Duration": "150 Capacity",
+          "Description": "A medical item that continuously restores health during use. Can be used on yourself or your allies."
+        },
+        {
+          "Item": "ARC Powercell",
+          "Recharge": "2/s",
+          "Use Time": "3s",
+          "Duration": "10s",
+          "Description": "A valuable resource that drops from all ARC enemies.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/d/df/ARC_Powercell.png/50px-ARC_Powercell.png.webp"
+        },
+        {
+          "Item": "Integrated Shield Recharger",
+          "Recharge": "50",
+          "Use Time": "2s",
+          "Duration": "-",
+          "Description": "Reusable Surge Shield recharger included in theTactical Mk. 3 (Defensive)augment.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/c9/Surge_Shield_Recharger.png/50px-Surge_Shield_Recharger.png.webp"
+        },
+        {
+          "Item": "Shield Recharger",
+          "Recharge": "4/s",
+          "Use Time": "2s",
+          "Duration": "10s",
+          "Description": "A handheld repair kit that recharges a shield over time.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/44/Shield_Recharger.png/50px-Shield_Recharger.png.webp"
+        },
+        {
+          "Item": "Surge Shield Recharger",
+          "Recharge": "50",
+          "Use Time": "5s",
+          "Duration": "-",
+          "Description": "A handheld kit that recharges a shield on use.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/c9/Surge_Shield_Recharger.png/50px-Surge_Shield_Recharger.png.webp"
+        },
+        {
+          "Item": "Adrenaline Shot",
+          "Stamina": "5/s + 100",
+          "Use Time": "1s",
+          "Duration": "10s",
+          "Description": "A serum that fully restores stamina and temporarily increases stamina regeneration.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/1/1b/Adrenaline_Shot.png/50px-Adrenaline_Shot.png.webp"
+        },
+        {
+          "Item": "Agave Juice",
+          "Stamina": "5/s",
+          "Use Time": "1s",
+          "Duration": "10s",
+          "Description": "A concoction that temporarily increases stamina regeneration, at a small initial cost to health.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/a8/Agave_Juice.png/50px-Agave_Juice.png.webp"
+        },
+        {
+          "Item": "Apricot",
+          "Stamina": "20",
+          "Use Time": "1s",
+          "Duration": "-",
+          "Description": "A sun ripe apricot. Can be consumed for a small amount of stamina.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/f/fc/Apricot.png/50px-Apricot.png.webp"
+        },
+        {
+          "Item": "Bloated Tuna Can",
+          "Stamina": "25",
+          "Use Time": "1s",
+          "Duration": "-",
+          "Description": "Something tells you that you don't want to open this...",
+          "Image": "https://arcraiders.wiki/w/images/thumb/0/01/Bloated_Tuna_Can.png/50px-Bloated_Tuna_Can.png.webp"
+        },
+        {
+          "Item": "Fruit Mix",
+          "Stamina": "50",
+          "Use Time": "2s",
+          "Duration": "-",
+          "Description": "A food item that moderately increases both health and stamina.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/5a/Fruit_Mix.png/50px-Fruit_Mix.png.webp"
+        },
+        {
+          "Item": "Lemon",
+          "Stamina": "20",
+          "Use Time": "1s",
+          "Duration": "-",
+          "Description": "Can be consumed for a small amount of stamina.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/3/35/Lemon.png/50px-Lemon.png.webp"
+        },
+        {
+          "Item": "Olives",
+          "Stamina": "20",
+          "Use Time": "1s",
+          "Duration": "-",
+          "Description": "Can be consumed for a small amount of stamina.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/f/f3/Olives.png/50px-Olives.png.webp"
+        },
+        {
+          "Item": "Prickly Pear",
+          "Stamina": "20",
+          "Use Time": "1s",
+          "Duration": "-",
+          "Description": "Can be consumed for a small amount of stamina.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/8/80/Prickly_Pear.png/50px-Prickly_Pear.png.webp"
+        },
+        {
+          "Item": "Barricade Kit",
+          "Description": "A deployable cover that can block incoming damage until it breaks.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/cb/Barricade_Kit.png/50px-Barricade_Kit.png.webp"
+        },
+        {
+          "Item": "Door Blocker",
+          "Description": "A locking mechanism that can be placed on large metal doors to limit access.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/6/68/Door_Blocker.png/50px-Door_Blocker.png.webp"
+        },
+        {
+          "Item": "Fireworks Box",
+          "Description": "A remotely triggered arrangement of dazzling fireworks, sure to put on a show.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/0/0f/Fireworks_Box.png/50px-Fireworks_Box.png.webp"
+        },
+        {
+          "Item": "Remote Raider Flare",
+          "Description": "A deployable device that, when manually triggered, launches a Raider Distress Flare.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/f/ff/Remote_Raider_Flare.png/50px-Remote_Raider_Flare.png.webp"
+        },
+        {
+          "Item": "Zipline",
+          "Description": "A deployable zipline that allows you to quickly move between two locations.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/f/f9/Zipline.png/50px-Zipline.png.webp"
+        },
+        {
+          "Item": "Surge Coil",
+          "Description": "A deployable device that periodically electrifies the area around itself and briefly stuns anything caught within it.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/5b/Surge_Coil.png/50px-Surge_Coil.png.webp"
+        },
+        {
+          "Item": "Binoculars",
+          "Description": "A basic pair of binoculars with two levels of magnification.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/74/Binoculars.png/50px-Binoculars.png.webp"
+        },
+        {
+          "Item": "Flame Spray",
+          "Description": "A classic makeshift weapon, sure to leave scorch marks.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/73/Flame_Spray.png/50px-Flame_Spray.png.webp"
+        },
+        {
+          "Item": "Acoustic Guitar",
+          "Description": "A playable acoustic guitar used to attract ARC's attention, and impress other Raiders.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/50/Acoustic_Guitar.png/50px-Acoustic_Guitar.png.webp"
+        },
+        {
+          "Item": "Integrated Binoculars",
+          "Description": "Binoculars included withLooting Mk. 3 (Cautious)augment.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/74/Binoculars.png/50px-Binoculars.png.webp"
+        },
+        {
+          "Item": "Integrated Shield Recharger",
+          "Description": "Shield Recharger included withTactical Mk. 3 (Defensive)augment.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/c9/Surge_Shield_Recharger.png/50px-Surge_Shield_Recharger.png.webp"
+        },
+        {
+          "Item": "Noisemaker",
+          "Description": "A deployable proximity sensor that sounds an alarm when enemy raiders are detected.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/5c/Noisemaker.png/50px-Noisemaker.png.webp"
+        },
+        {
+          "Item": "Photoelectric Cloak",
+          "Description": "A gadget that allows the user to conceal themselves from ARC.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/0/06/Photoelectric_Cloak.png/50px-Photoelectric_Cloak.png.webp"
+        },
+        {
+          "Item": "Recorder",
+          "Description": "A playable recorder used to attract ARC's attention, and impress other Raiders.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/6/6d/Recorder.png/50px-Recorder.png.webp"
+        },
+        {
+          "Item": "Shaker",
+          "Description": "A rhythmic instrument used to attract ARC's attention, and impress other Raiders.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/22/Shaker.png/50px-Shaker.png.webp"
+        },
+        {
+          "Item": "Snap Hook",
+          "Description": "A gadget that allows the user to scale structures and cover large distances.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/56/Snap_Hook.png/50px-Snap_Hook.png.webp"
+        },
+        {
+          "Item": "Light Impact Grenade",
+          "Description": "A grenade that detonates on impact, dealing explosive damage in a small radius.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/4/4c/Light_Impact_Grenade.png/50px-Light_Impact_Grenade.png.webp"
+        },
+        {
+          "Item": "Heavy Fuze Grenade",
+          "Description": "A grenade that detonates after a delay, dealing explosive damage in its radius.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/e/ea/Heavy_Fuze_Grenade.png/50px-Heavy_Fuze_Grenade.png.webp"
+        },
+        {
+          "Item": "Blaze Grenade",
+          "Description": "A grenade that detonates on impact, covering an area in fire that deals damage over time.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/24/Blaze_Grenade.png/50px-Blaze_Grenade.png.webp"
+        },
+        {
+          "Item": "Gas Grenade",
+          "Description": "A grenade that emits a lingering toxic cloud on impact, draining the stamina of any Raiders within its area of effect.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/f/fe/Gas_Grenade.png/50px-Gas_Grenade.png.webp"
+        },
+        {
+          "Item": "Showstopper",
+          "Description": "A grenade that detonates after a delay, stunning enemies within its radius.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/1/18/Showstopper.png/50px-Showstopper.png.webp"
+        },
+        {
+          "Item": "Snap Blast Grenade",
+          "Description": "A grenade that sticks to surfaces, dealing explosive damage after a short delay.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/77/Snap_Blast_Grenade.png/50px-Snap_Blast_Grenade.png.webp"
+        },
+        {
+          "Item": "Seeker Grenade",
+          "Description": "A homing grenade that targets a single nearby ARC dealing explosive damage on impact.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/3/35/Seeker_Grenade.png/50px-Seeker_Grenade.png.webp"
+        },
+        {
+          "Item": "Shrapnel Grenade",
+          "Description": "A makeshift fuze grenade that bursts into razor-sharp fragments upon detonation.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/5f/Shrapnel_Grenade.png/50px-Shrapnel_Grenade.png.webp"
+        },
+        {
+          "Item": "Trigger 'Nade",
+          "Description": "A remote-detonated grenade that can stick to surfaces and ARC, dealing explosive damage when triggered.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/cc/Trigger_%27Nade.png/50px-Trigger_%27Nade.png.webp"
+        },
+        {
+          "Item": "Trailblazer",
+          "Description": "A grenade that emits a trail of flammable gas along its path, causing an explosive chain reaction when it ignites.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/8/89/Trailblazer.png/50px-Trailblazer.png.webp"
+        },
+        {
+          "Item": "Wolfpack",
+          "Description": "A grenade that scatters into multiple homing missiles, each one targeting ARC and dealing explosive damage on impact.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/24/Wolfpack.png/50px-Wolfpack.png.webp"
+        },
+        {
+          "Item": "Lure Grenade",
+          "Description": "A noisy device that sticks to surfaces distracting nearby ARC machines and drawing their fire.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/7/77/Lure_Grenade.png/50px-Lure_Grenade.png.webp"
+        },
+        {
+          "Item": "Li'l Smoke Grenade",
+          "Description": "A grenade that pops into a thick but small smoke cloud on impact, blocking visibility from ARC and other Raiders.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/0/0d/Li%27l_Smoke_Grenade.png/50px-Li%27l_Smoke_Grenade.png.webp"
+        },
+        {
+          "Item": "Smoke Grenade",
+          "Description": "A grenade that creates a lingering smoke cloud on impact, blocking visibility from ARC and other Raiders.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/d/d5/Smoke_Grenade.png/50px-Smoke_Grenade.png.webp"
+        },
+        {
+          "Item": "Tagging Grenade",
+          "Description": "A grenade that detonates after a delay, tagging Raiders and ARC enemies in an area, allowing you to briefly track their location.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/e/e5/Tagging_Grenade.png/50px-Tagging_Grenade.png.webp"
+        },
+        {
+          "Item": "Green Light Stick",
+          "Description": "A throwable chemical light that illuminates the area around it.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/27/Green_Light_Stick.png/50px-Green_Light_Stick.png.webp"
+        },
+        {
+          "Item": "Yellow Light Stick",
+          "Description": "A throwable chemical light that illuminates the area around it.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/1/1f/Yellow_Light_Stick.png/50px-Yellow_Light_Stick.png.webp"
+        },
+        {
+          "Item": "Red Light Stick",
+          "Description": "A throwable chemical light that illuminates the area around it.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/9/93/Red_Light_Stick.png/50px-Red_Light_Stick.png.webp"
+        },
+        {
+          "Item": "Blue Light Stick",
+          "Description": "A throwable chemical light that illuminates the area around it.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/cc/Blue_Light_Stick.png/50px-Blue_Light_Stick.png.webp"
+        },
+        {
+          "Item": "Firecracker",
+          "Description": "A device that sparks and pops in a pleasant manner.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/8/86/Firecracker.png/50px-Firecracker.png.webp"
+        },
+        {
+          "Item": "Blaze Grenade Trap",
+          "Description": "A laser trip wire that detonates a Blaze Grenade.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/af/Blaze_Grenade_Trap.png/50px-Blaze_Grenade_Trap.png.webp"
+        },
+        {
+          "Item": "Gas Grenade Trap",
+          "Description": "A laser trip wire that detonates a Gas Grenade.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/3/33/Gas_Grenade_Trap.png/50px-Gas_Grenade_Trap.png.webp"
+        },
+        {
+          "Item": "Lure Grenade Trap",
+          "Description": "A laser trip wire that detonates a Lure Grenade.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/9/92/Lure_Grenade_Trap.png/50px-Lure_Grenade_Trap.png.webp"
+        },
+        {
+          "Item": "Smoke Grenade Trap",
+          "Description": "A laser trip wire that detonates a Smoke Grenade.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/ac/Smoke_Grenade_Trap.png/50px-Smoke_Grenade_Trap.png.webp"
+        },
+        {
+          "Item": "Explosive Mine",
+          "Description": "A proximity-triggered mine that pops up and explodes, dealing damage to anything within its radius.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/2/22/Explosive_Mine.png/50px-Explosive_Mine.png.webp"
+        },
+        {
+          "Item": "Gas Mine",
+          "Description": "A proximity-triggered mine that pops up and deploys a gas cloud that rapidly drains stamina.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/ce/Gas_Mine.png/50px-Gas_Mine.png.webp"
+        },
+        {
+          "Item": "Jolt Mine",
+          "Description": "A proximity-triggered mine that pops up and stuns anything within its radius.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/5/5a/Jolt_Mine.png/50px-Jolt_Mine.png.webp"
+        },
+        {
+          "Item": "Pulse Mine",
+          "Description": "A proximity-triggered mine that pops up and knocks back anything within its radius.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/a/af/Pulse_Mine.png/50px-Pulse_Mine.png.webp"
+        },
+        {
+          "Item": "Deadline",
+          "Description": "A mine that deals damage to anything within its radius once the timer runs out.",
+          "Image": "https://arcraiders.wiki/w/images/thumb/c/c7/Deadline.png/50px-Deadline.png.webp"
+        }
+      ]
+    }
+  }
+}

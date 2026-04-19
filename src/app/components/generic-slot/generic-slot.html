@@ -1,0 +1,6 @@
+<div class="generic-slot" [class.filled]="item()">
+  @if (item()) {
+    <img [src]="item()!.Image" [alt]="name" />
+    <span class="slot-tooltip">{{ name }}</span>
+  }
+</div>

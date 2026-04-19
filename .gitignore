@@ -6,6 +6,13 @@
 /out-tsc
 /bazel-out
 
+scripts
+
+.angular
+.claude
+.vscode
+
+
 # Node
 /node_modules
 npm-debug.log

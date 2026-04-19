@@ -1,1 +1,286 @@
-/* You can add global styles to this file, and also import other style files */
+@use 'variables' as *;
+@use 'grid' as *;
+@use 'utils' as *;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Rajdhani:wght@500;600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: $color-dark;
+  color: $color-light;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse 60% 50% at 10% 60%, rgba($color-cyan, 0.04) 0%, transparent 100%),
+    radial-gradient(ellipse 50% 40% at 90% 20%, rgba($color-green, 0.03) 0%, transparent 100%);
+}
+
+// ─── Slots ───────────────────────────────────────────────
+
+.slot {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: rgba($color-light, 0.03);
+  border: 1px solid rgba($color-light, 0.1);
+  border-radius: 0.875rem;
+  padding: 8px;
+  transition: border-color 0.25s, background 0.25s, box-shadow 0.25s;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    background: linear-gradient(135deg, rgba($color-cyan, 0.15), transparent 50%);
+    opacity: 0;
+    transition: opacity 0.25s;
+    pointer-events: none;
+  }
+
+  &:hover {
+    border-color: rgba($color-cyan, 0.45);
+    background: rgba($color-cyan, 0.04);
+    box-shadow: 0 0 20px rgba($color-cyan, 0.08), inset 0 0 12px rgba($color-cyan, 0.04);
+
+    &::before { opacity: 1; }
+  }
+
+  &--sm {
+    width: 90px;
+    height: 90px;
+    border-radius: 0.75rem;
+    padding: 6px;
+  }
+}
+
+// ─── Layout ──────────────────────────────────────────────
+
+$section-gap: 1.75rem;
+$slot-gap: 0.875rem;
+$label-gap: 0.6rem;
+
+.loadout-row {
+  align-items: flex-start;
+  padding-block: 2rem;
+  gap: 1.5rem;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: $section-gap;
+  background: rgba($color-light, 0.02);
+  border: 1px solid rgba($color-light, 0.06);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+
+  &.glass {
+    background: rgba($color-dark, 0.55);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-color: rgba($color-light, 0.1);
+  }
+}
+
+.left-panel {
+  display: flex;
+  flex-direction: column;
+  gap: $section-gap;
+
+  &__augments-wrapper,
+  &__weapons {
+    display: flex;
+    flex-direction: column;
+    gap: $label-gap;
+  }
+
+  &__augments {
+    display: flex;
+    flex-direction: row;
+    gap: $slot-gap;
+  }
+
+  &__weapons .slot {
+    width: 100%;
+  }
+}
+
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.weapon-slot {
+  width: 100%;
+  height: 150px;
+}
+
+// ─── Labels ──────────────────────────────────────────────
+
+.slots-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba($color-light, 0.4);
+
+  &::before {
+    content: '';
+    display: block;
+    width: 12px;
+    height: 2px;
+    background: $color-cyan;
+    border-radius: 2px;
+    opacity: 0.7;
+  }
+}
+
+// ─── Header ──────────────────────────────────────────────
+
+.app-header {
+  border-bottom: 1px solid rgba($color-light, 0.06);
+  padding-block: 1.25rem;
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba($color-dark, 0.85);
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  &__eyebrow {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $color-cyan;
+    opacity: 0.8;
+  }
+
+  &__title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    line-height: 1;
+    color: $color-light;
+  }
+}
+
+// ─── Button ──────────────────────────────────────────────
+
+.btn-generate {
+  padding: 0.7rem 1.5rem;
+  background: transparent;
+  color: $color-cyan;
+  border: 1px solid rgba($color-cyan, 0.5);
+  border-radius: 0.5rem;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, box-shadow 0.2s, color 0.2s;
+  white-space: nowrap;
+
+  &:hover {
+    background: rgba($color-cyan, 0.1);
+    border-color: $color-cyan;
+    box-shadow: 0 0 20px rgba($color-cyan, 0.2);
+    color: $color-light;
+  }
+
+  &:active {
+    background: rgba($color-cyan, 0.2);
+    box-shadow: 0 0 8px rgba($color-cyan, 0.3);
+  }
+}
+
+// ─── Quick Items ─────────────────────────────────────────
+
+.quick-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 90px);
+  gap: $slot-gap;
+}
+
+// ─── Map background ──────────────────────────────────────
+
+.map-bg {
+  position: relative;
+  min-height: calc(100vh - 72px);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 0.6s ease;
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to right,
+      rgba($color-dark, 0.92) 0%,
+      rgba($color-dark, 0.7) 50%,
+      rgba($color-dark, 0.4) 100%
+    );
+    pointer-events: none;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+// ─── Map info ────────────────────────────────────────────
+
+.map-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+
+  &__label {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $color-cyan;
+    opacity: 0.8;
+  }
+
+  &__name {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    line-height: 1;
+    color: $color-light;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+  }
+
+  &__desc {
+    font-size: 0.78rem;
+    color: rgba($color-light, 0.4);
+    max-width: 36ch;
+    line-height: 1.5;
+  }
+}

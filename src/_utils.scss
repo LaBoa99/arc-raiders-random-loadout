@@ -1,0 +1,15 @@
+$sizes: (25, 50, 75, 100);
+
+@each $size in $sizes {
+  .w-#{$size} { width: percentage(calc($size / 100)); }
+  .h-#{$size} { height: percentage(calc($size / 100)); }
+}
+
+.w-auto { width: auto; }
+.h-auto { height: auto; }
+
+.vw-100 { width: 100vw; }
+.vh-100 { height: 100vh; }
+
+.min-vw-100 { min-width: 100vw; }
+.min-vh-100 { min-height: 100vh; }
