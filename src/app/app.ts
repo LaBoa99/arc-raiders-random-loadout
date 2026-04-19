@@ -3,9 +3,11 @@ import { RouterOutlet } from '@angular/router';
 import { LoadoutBuilderService } from './core/services/loadout-builder';
 import { GenericSlot } from './components/generic-slot/generic-slot';
 import { WeaponSlot } from './components/weapon-slot/weapon-slot';
+import { randomPick } from './core/utils/random.utils';
 import type { Loadout, QuickUseItem } from './core/interfaces/loadout.interface';
 
 const QUICK_SLOTS_TOTAL = 6;
+const ROMAN = ['I', 'II', 'III', 'IV'];
 
 @Component({
   selector: 'app-root',
@@ -17,6 +19,8 @@ export class App {
   protected readonly title = signal('arc-raiders-random-loadout');
 
   loadout: Loadout | null = null;
+  primaryRoman = '';
+  secondaryRoman = '';
 
   constructor(private builder: LoadoutBuilderService) {}
 
@@ -32,6 +36,7 @@ export class App {
 
   generateLoadout(): void {
     this.loadout = this.builder.generate();
+    [this.primaryRoman, this.secondaryRoman] = randomPick(ROMAN, 2);
     console.log('Loadout generado:', this.loadout);
   }
 }

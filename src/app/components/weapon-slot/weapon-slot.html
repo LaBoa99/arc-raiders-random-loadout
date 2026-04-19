@@ -1,7 +1,7 @@
 <div class="weapon-slot-inner">
   @if (weapon()) {
-    @if (roman) {
-      <span class="weapon-roman">{{ roman }}</span>
+    @if (roman()) {
+      <span class="weapon-roman">{{ roman() }}</span>
     }
 
     <img [src]="weapon()!.Image" [alt]="weapon()!.Name" />

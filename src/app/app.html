@@ -46,10 +46,10 @@
           <div class="left-panel__weapons">
             <span class="slots-label">Weapons</span>
             <div class="slot weapon-slot">
-              <app-weapon-slot [weapon]="loadout?.primary_weapon ?? null" [mods]="loadout?.primary_mods ?? []" roman="I" />
+              <app-weapon-slot [weapon]="loadout?.primary_weapon ?? null" [mods]="loadout?.primary_mods ?? []" [roman]="primaryRoman" />
             </div>
             <div class="slot weapon-slot">
-              <app-weapon-slot [weapon]="loadout?.secondary_weapon ?? null" [mods]="loadout?.secondary_mods ?? []" roman="II" />
+              <app-weapon-slot [weapon]="loadout?.secondary_weapon ?? null" [mods]="loadout?.secondary_mods ?? []" [roman]="secondaryRoman" />
             </div>
           </div>
         </div>

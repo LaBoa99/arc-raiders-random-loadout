@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 import { LoadoutService } from './loadout';
-import { randomPick } from '../utils/random.utils';
+import { randomPick, maybe } from '../utils/random.utils';
 import type { ILoadoutBuilder, Loadout, Weapon, WeaponMod } from '../interfaces/loadout.interface';
 
 @Injectable({
@@ -31,10 +31,12 @@ export class LoadoutBuilderService implements ILoadoutBuilder {
     this._quickItemSlots = Number(augment['Slots: Quick Use']) || 4;
   }
 
-  // Step 2: filter shields by augment compatibility
+  // Step 2: filter shields by augment compatibility (5% chance empty)
   chooseShield(): void {
+    if (maybe(0.05)) return;
+
     const compatible = this.data.shields.filter(shield => {
-      const type = shield.Name.split(' ')[0]; // "Light", "Medium", "Heavy"
+      const type = shield.Name.split(' ')[0];
       return this._compatibleShieldTypes.includes(type);
     });
 
@@ -43,9 +45,10 @@ export class LoadoutBuilderService implements ILoadoutBuilder {
     this._loadout.shield = shield;
   }
 
-  // Step 3: pick N quick items based on augment slots
+  // Step 3: pick N quick items, each slot has 25% chance of being empty
   chooseQuickUseItems(): void {
-    this._loadout.quick_items = randomPick(this.data.quickUseItems, this._quickItemSlots);
+    const all = randomPick(this.data.quickUseItems, this._quickItemSlots);
+    this._loadout.quick_items = all.filter(() => !maybe(0.25));
   }
 
   // Step 4: pick primary weapon
@@ -54,19 +57,24 @@ export class LoadoutBuilderService implements ILoadoutBuilder {
     this._loadout.primary_weapon = weapon;
   }
 
+  // Each mod slot has 50% chance of being empty
   chooseMods(weapon: Weapon): WeaponMod[] {
     const modSlotTypes = [...new Set(weapon['Mod Components'])];
     const allMods = this.data.config.sections.mods.items;
 
-    return modSlotTypes.map(slotType => {
-      const matching = allMods.filter(mod => mod['Slot'] === slotType);
-      const [picked] = randomPick(matching, 1);
-      return picked as WeaponMod;
-    }).filter(Boolean);
+    return modSlotTypes
+      .filter(() => !maybe(0.5))
+      .map(slotType => {
+        const matching = allMods.filter(mod => mod['Slot'] === slotType);
+        const [picked] = randomPick(matching, 1);
+        return picked as WeaponMod;
+      }).filter(Boolean);
   }
 
-  // Step 5: pick secondary weapon, different type from primary
+  // Step 5: pick secondary weapon (25% chance empty), different type from primary
   chooseSecondaryWeapon(): void {
+    if (maybe(0.25)) return;
+
     const primary = this._loadout.primary_weapon;
     const pool = primary
       ? this.data.weapons.filter(w => w['Ammo Type'] !== primary['Ammo Type'])
